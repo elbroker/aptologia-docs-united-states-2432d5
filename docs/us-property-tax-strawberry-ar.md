@@ -1,0 +1,13 @@
+# Property Taxes in Strawberry, AR: $480 a Year (0.32%)
+
+> The typical homeowner in Strawberry, AR pays $480 a year in property taxes, or 0.32% of the value of a typical home ($150,000). That is 85% less than the…
+
+## Highlights
+
+1. How much are property taxes in Strawberry? The median is $480 a year, or 0.32% of the home’s value.
+2. Are property taxes high in Strawberry? Owners pay 0.32% of home value, against 0.55% in Arkansas and 0.94% nationwide.
+3. How much is property tax on a $300,000 house in Strawberry? About $960 a year, or $80 a month, at a rate of 0.32%.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/property-tax/strawberry-ar](https://www.aptologia.com/us/property-tax/strawberry-ar)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
