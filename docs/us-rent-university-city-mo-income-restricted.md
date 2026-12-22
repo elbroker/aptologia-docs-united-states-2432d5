@@ -1,0 +1,13 @@
+# 7 Income-Restricted Apartment Buildings in University City, MO
+
+> University City, MO has 7 buildings with 452 apartments set aside for households under an income limit. 1 is for seniors.
+
+## Highlights
+
+1. University City, MO has 7 buildings with 452 apartments set aside for households under an income limit. 1 is for seniors.
+2. How many income-restricted buildings are in University City? 7, with 452 income-restricted apartments. The largest is Parkview Place, with 156.
+3. Is income-restricted the same as Section 8? No. Here the limit belongs to the apartment. A Section 8 voucher belongs to your household and moves with you.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/university-city-mo/income-restricted](https://www.aptologia.com/us/rent/university-city-mo/income-restricted)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
